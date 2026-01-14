@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logica de Programacion-1</title> <!-- Titulo de la pag, en el navegador -->
+    <!-- Enlace de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalnia+Glaze:wght@100..700&family=Story+Script&display=swap"
+        rel="stylesheet">
+
+    <!-- Enlace CSS, siempre abajo de Bootstrap -->
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <body>
+        <header> Ordenando 3 numeros </header> <!-- Titulo principal  -->
+
+        <main>
+            <section id="instrucciones-seccion">
+                <!--  
+                <img src="./cat-programer.webp" class="rounded mx-auto d-block" width="40%" alt="Gatito programador"
+                    id="miImagenUnica" /> -->
+                    
+                    <!-- Aqui va la imagen -->
+                    
+                <h1> Instrucciones </h1><!-- Instrucciones -->
+                <p> Crear un programa en Javascript que realice lo siguiente:</p>
+                <ul class="instrucciones">
+                    <li class="list"> Debe solicitar al usuario 3 números por prompt y guardarlos en sus respectivas
+                        variables.</li>
+                    <li class="list"> Debe analizar los números, identificar cual es el número mayor, el número del
+                        centro y el número menor.</li>
+                    <li class="list"> Debe imprimir los números por consola o por el DOM ordenados de mayor a menor, y
+                        de menor a mayor.</li>
+                    <li class="list"> Debe ser capaz de identificar si los números son iguales e imprimir un mensaje por
+                        consola o por el DOM diciendo que los números son iguales.</li>
+                </ul>
+
+                
+            </section>
+            <section id="resultado-seccion">
+                <h2> Numeros a ordenar </h2>
+                <a> <span id="alert">--</span></a>  <br>
+                <button id="botonEjecutar" onclick="ordenarNumeros()">Ordenar</button>
+                <div id="resultado">
+                    <p>Numeros ingresados: <span id="numeros-input">--</span></p>   
+                    <p>Ordenados de mayor a menor: <span id="mayor-display">--</span></p>
+                    <p>Ordenados de menor a mayor: <span id="menor-display">--</span></p>
+                </div>
+                
+            </section>
+
+
+
+        </main>
+
+
+        <script src="./script.js"></script>
+    </body>
+
+</html>
